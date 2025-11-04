@@ -3,7 +3,7 @@
 ## Informações Gerais
 
 - **ID:** 21  
-- **Título:** Registrar informações com o dado obrigatório status inválido  
+- **Título:** Registrar informações de destino com o dado obrigatório status inválido  
 - **Prioridade:** Alta  
 - **Rastreabilidade:** US04  
 - **Endpoint:** `/api/destinations`  
