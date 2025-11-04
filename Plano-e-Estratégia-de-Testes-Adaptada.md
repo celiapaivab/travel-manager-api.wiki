@@ -1,0 +1,180 @@
+# Plano e Estratégia de Testes Adaptada
+
+Baseado na ISO-29119-3.  
+Material extraído do curso **Liderança em Testes de Software** com **Júlio de Lima**.  
+Saiba mais em [www.juliodelima.com.br](https://www.juliodelima.com.br).
+
+## 1. Épico e Estimativa Geral de Esforço em Testes
+
+**Gerenciar destinos de viagem**  
+Garantir que todos os endpoints da API funcionem corretamente, respeitando regras de negócio, status codes e estrutura de resposta.  
+**Esforço estimado:** XX horas (incluindo automação e revisão de relatórios)
+
+---
+
+## 2. User Stories e Estimativa de Esforço em Testes
+
+| Código | Descrição | Esforço |
+|--------|-----------|---------|
+| US01   | Como usuário, quero me registrar. |  |
+| US02   | Como usuário, quero fazer login. |  |
+| US03   | Como usuário, quero acessar minhas informações. |  |
+| US04   | Como usuário, quero adicionar destinos à lista de desejos. |  |
+| US05   | Como usuário, quero acessar todos os destinos na minha lista. |  |
+| US06   | Como usuário, quero buscar detalhes de um destino específico na minha lista. |  |
+| US07   | Como usuário, quero atualizar as informações dos destinos na minha lista. |  |
+| US08   | Como usuário, quero deletar um destino específico da minha lista. |  |
+
+---
+
+## 3. Condições de Teste e Camadas
+
+### US01: Como usuário, quero me registrar.
+
+| ID | Condição | Resultado Esperado | Camada |
+|----|----------|------------------|--------|
+|    | O usuário poderá se cadastrar inserindo dados válidos. | 201 Usuário registrado | API |
+|    | O usuário não poderá se cadastrar inserindo dados inválidos. | 400 Campos obrigatórios ausentes ou inválidos | API |
+|    | O usuário não poderá se cadastrar com campos obrigatórios ausentes. | 400 Campos obrigatórios ausentes ou inválidos | API |
+|    | O usuário não poderá se cadastrar com nome de usuário já cadastrado. | 409 Nome de usuário já cadastrado | API |
+
+### US02: Como usuário, quero fazer login.
+
+| ID | Condição | Resultado Esperado | Camada |
+|----|----------|------------------|--------|
+|    | O usuário poderá fazer login com credenciais válidas. | 200 Login bem-sucedido | API |
+|    | O usuário não poderá fazer login com credenciais inválidas. | 401 Usuário ou senha inválidos | API |
+|    | O usuário não poderá fazer login com campos obrigatórios ausentes. | 400 Campos obrigatórios ausentes | API |
+
+### US03: Como usuário, quero acessar minhas informações.
+
+| ID | Condição | Resultado Esperado | Camada |
+|----|----------|------------------|--------|
+|    | O usuário poderá acessar suas informações com autenticação válida. | 200 Dados do usuário | API |
+|    | O usuário não poderá acessar suas informações sem autenticação válida. | 401 Token não fornecido | API |
+|    | O usuário não poderá acessar suas informações com autenticação inválida. | 403 Token inválido | API |
+|    | O usuário não poderá acessar informações de outro usuário. | 404 Usuário não encontrado | API |
+
+### US04: Como usuário, quero adicionar destinos à lista de desejos.
+
+| ID | Condição | Resultado Esperado | Camada |
+|----|----------|------------------|--------|
+|    | O usuário poderá registrar um destino com dados válidos. | 201 Destino criado | API |
+|    | O usuário não poderá registrar um destino com campos obrigatórios ausentes. | 400 Nome ou status ausente ou inválido | API |
+|    | O usuário não poderá registrar um destino com dados inválidos. | 400 Nome ou status ausente ou inválido | API |
+|    | O usuário não poderá registrar um destino sem autenticação válida. | 401 Token não fornecido | API |
+|    | O usuário não poderá registrar um destino com autenticação inválida. | 403 Token inválido | API |
+
+### US05: Como usuário, quero acessar todos os destinos na minha lista.
+
+| ID | Condição | Resultado Esperado | Camada |
+|----|----------|------------------|--------|
+|    | O usuário poderá acessar sua lista de destinos com dados e autenticação válida. | 200 Lista de destinos | API |
+|    | O usuário não poderá acessar sua lista de destinos sem autenticação válida. | 401 Token não fornecido | API |
+|    | O usuário não poderá acessar sua lista de destinos com autenticação inválida. | 403 Token inválido | API |
+
+### US06: Como usuário, quero buscar detalhes de um destino específico na minha lista.
+
+| ID | Condição | Resultado Esperado | Camada |
+|----|----------|------------------|--------|
+|    | O usuário poderá acessar as informações do destino com dados e autenticação válida. | 200 Detalhes do destino | API |
+|    | O usuário não poderá acessar informações de destinos inexistentes. | 404 Destino não encontrado | API |
+|    | O usuário não poderá acessar informações do destino sem autenticação válida. | 401 Token não fornecido | API |
+|    | O usuário não poderá acessar informações do destino com autenticação inválida. | 403 Token inválido | API |
+
+### US07: Como usuário, quero atualizar as informações dos destinos na minha lista.
+
+| ID | Condição | Resultado Esperado | Camada |
+|----|----------|------------------|--------|
+|    | O usuário poderá atualizar as informações do destino com dados e autenticação válida. | 200 Destino atualizado | API |
+|    | O usuário não poderá atualizar as informações do destino com status inválido. | 400 Status inválido | API |
+|    | O usuário não poderá atualizar informações de destino inexistentes. | 404 Destino não encontrado | API |
+|    | O usuário não poderá atualizar informações do destino sem autenticação válida. | 401 Token não fornecido | API |
+|    | O usuário não poderá atualizar informações do destino com autenticação inválida. | 403 Token inválido | API |
+
+### US08: Como usuário, quero deletar um destino específico da minha lista.
+
+| ID | Condição | Resultado Esperado | Camada |
+|----|----------|------------------|--------|
+|    | O usuário poderá deletar um destino com dados e autenticação válida. | 200 Destino removido com sucesso | API |
+|    | O usuário não poderá deletar um destino inexistente. | 404 Destino não encontrado | API |
+|    | O usuário não poderá deletar um destino sem autenticação válida. | 401 Token não fornecido | API |
+|    | O usuário não poderá deletar um destino com autenticação inválida. | 403 Token inválido | API |
+
+---
+
+## 4. Missões de Teste Exploratório
+
+**Missão 1 - Registro de usuário com strings longas**  
+  - **Explore** o endpoint de registro  
+  - **Com** heurística de teste de Strings longas  
+  - **Para descobrir** como o sistema lida com usernames e senhas contendo dados inválidos.
+
+**Missão 2 - Registro de usuário com caracteres asiáticos**  
+  - **Explore** o endpoint de registro  
+  - **Com** heurística de teste de Caracteres asiáticos  
+  - **Para descobrir** como o sistema lida com usernames e senhas contendo dados inválidos.
+
+**Missão 3 - Registro de usuário com caracteres especiais**  
+  - **Explore** o endpoint de registro  
+  - **Com** heurística de teste de Caracteres especiais  
+  - **Para descobrir** como o sistema lida com usernames e senhas contendo dados inválidos.
+
+**Missão 4 - Login de usuário não existente**  
+  - **Explore** o endpoint de login  
+  - **Com** heurística de teste de Nome inexistente  
+  - **Para descobrir** como o sistema responde ao tentar logar com um usuário que não existe.
+
+**Missão 5 - Funcionamento CRUD de destinos**  
+  - **Explore** todos os endpoints de destinos (POST, GET, PUT, DELETE)  
+  - **Com** heurística de teste do tipo CRUD  
+  - **Para descobrir** se o funcionamento das operações de criar, ler, atualizar e deletar mantém a integridade dos dados.
+
+**Missão 6 - Autenticação de endpoints**  
+  - **Explore** todos os endpoints protegidos com autenticação  
+  - **Com** heurística de teste do tipo abordagem contrária  
+  - **Para descobrir** se o sistema impede acesso sem token válido, com token inválido ou com token de outro usuário.
+
+**Missão 7 - Criação de destino com status inválido**  
+  - **Explore** o endpoint de registro de destino  
+  - **Com** heurística de teste do tipo abordagem contrária  
+  - **Para descobrir** como o sistema reage quando um destino é criado com status inválido.
+
+**Missão 8 - Edição de destino com informações inválidas**  
+  - **Explore** o endpoint de registro de destino  
+  - **Com** heurística de teste do tipo abordagem contrária  
+  - **Para descobrir** como o sistema reage ao tentar atualizar um destino com dados incorretos.
+
+---
+
+## 5. Testes Não-Funcionais
+
+| Tipo | Teste | Resultado Esperado |
+|------|-------|------------------|
+| Performance | | |
+| Performance | | |
+| Performance | | |
+
+---
+
+## 6. Automação de Testes
+
+| ID | Condição | Resultado Esperado | Camada |
+|----|----------|------------------|--------|
+|    |          |                  |        |
+
+---
+
+## 7. Mapeamento dos Dados de Teste
+
+| Dado | Tipo | Responsável | Status |
+|------|------|------------|--------|
+|      |      |            |        |
+
+---
+
+## 8. Defeitos Conhecidos
+
+| ID | Defeito | Camada |
+|----|---------|--------|
+|    |         |        |
