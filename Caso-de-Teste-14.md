@@ -18,8 +18,8 @@
 
 | Passo | Ação | Resultado Esperado |
 |-------|------|------------------|
-| 1 | Fazer login com o usuário: <br>username: `"maria.silva"`<br>password: `"123456"` | Token inválido é fornecido |
-| 2 | Enviar requisição GET para `/api/users/user` utilizando o token inválido | A API retorna status 403 com a mensagem "Token inválido" |
+| 1 | Fazer login com o usuário: <br>username: `"maria.silva"`<br>password: `"123456"` | Login realizado com sucesso |
+| 2 | Enviar requisição GET para `/api/users/user` utilizando um token inválido | A API retorna status 403 com a mensagem "Token inválido" |
 
 ## Pós-Condições
 
