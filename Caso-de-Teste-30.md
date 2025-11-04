@@ -18,7 +18,7 @@
 
 | Passo | Ação | Resultado Esperado |
 |-------|------|--------------------|
-| 1 | Fazer login com o usuário:<br>username: `"maria.silva"`<br>password: `"123456"` | Token inválido é gerado |
+| 1 | Fazer login com o usuário:<br>username: `"maria.silva"`<br>password: `"123456"` | Token válido é gerado |
 | 2 | Registrar um novo destino com os dados:<br><pre>{<br>  "name": "rio",<br>  "status": "wishlist",<br>  "details": "visitar copa",<br>  "date": "2025-12-04"<br>}</pre>utilizando o token válido | O destino `"rio"` é registrado com sucesso |
 | 3 | Enviar requisição **GET** para `/api/destinations/{id}` utilizando o token inválido e fornecendo o id do destino registrado | A API retorna **status 403** com a mensagem **"Token inválido"** |
 
