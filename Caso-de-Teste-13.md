@@ -18,7 +18,7 @@
 
 | Passo | Ação | Resultado Esperado |
 |-------|------|------------------|
-| 1 | Fazer login com o usuário: <br>username: `"maria.silva"`<br>password: `"123456"` | Token de autenticação não é fornecido |
+| 1 | Fazer login com o usuário: <br>username: `"maria.silva"`<br>password: `"123456"` | Login realizado com sucesso |
 | 2 | Enviar requisição GET para `/api/users/user` sem token | A API retorna status 401 com a mensagem "Token não fornecido" |
 
 ## Pós-Condições
