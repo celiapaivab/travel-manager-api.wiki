@@ -3,7 +3,7 @@
 ## Informações Gerais
 
 - **ID:** 18  
-- **Título:** Registrar informações sem o dado obrigatório nome  
+- **Título:** Registrar informações de destino sem o dado obrigatório nome  
 - **Prioridade:** Alta  
 - **Rastreabilidade:** US04  
 - **Endpoint:** `/api/destinations`  
