@@ -17,7 +17,7 @@
 
 | Passo | Ação | Resultado Esperado |
 |-------|------|------------------|
-| 1 | Enviar requisição POST para `/api/users/register` com os dados: <br>username: `"celia.bruno"`<br>senha: `"123456"` | A API retorna status 400 com a mensagem "Campos obrigatórios ausentes ou inválidos" |
+| 1 | Enviar requisição POST para `/api/users/register` com os dados: <br>username: `"celia.bruno"`<br>password: `"123456"` | A API retorna status 400 com a mensagem "Campos obrigatórios ausentes ou inválidos" |
 
 ## Pós-Condições
 
