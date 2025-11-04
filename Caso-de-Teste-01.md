@@ -17,8 +17,8 @@
 
 | Passo | Ação | Resultado Esperado |
 |-------|------|------------------|
-| 1 | Enviar requisição POST para `/api/users/register` com os dados: <br>username: "maria.silva"<br>senha: "123456" | A API retorna status 201 com a mensagem "Usuário registrado" |
+| 1 | Enviar requisição POST para `/api/users/register` com os dados: <br>username: `"maria.silva"`<br>senha: `"123456"` | A API retorna status 201 com a mensagem "Usuário registrado" |
 
 ## Pós-Condições
 
-- O novo usuário `maria.silva` estará registrado na base de dados da aplicação
+- O novo usuário `"maria.silva"` estará registrado na base de dados da aplicação
