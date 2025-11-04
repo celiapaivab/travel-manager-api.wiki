@@ -31,75 +31,75 @@ Garantir que todos os endpoints da API funcionem corretamente, respeitando regra
 
 ### US01: Como usuário, quero me registrar.
 
-| ID | Condição | Resultado Esperado | Camada |
-|----|----------|------------------|--------|
-|    | O usuário poderá se cadastrar inserindo dados válidos. | 201 Usuário registrado | API |
-|    | O usuário não poderá se cadastrar inserindo dados inválidos. | 400 Campos obrigatórios ausentes ou inválidos | API |
-|    | O usuário não poderá se cadastrar com campos obrigatórios ausentes. | 400 Campos obrigatórios ausentes ou inválidos | API |
-|    | O usuário não poderá se cadastrar com nome de usuário já cadastrado. | 409 Nome de usuário já cadastrado | API |
+| ID   | Condição | Resultado Esperado | Camada |
+|------|----------|------------------|--------|
+| CT01 | O usuário poderá se cadastrar inserindo dados válidos. | 201 Usuário registrado | API |
+| CT02 | O usuário não poderá se cadastrar inserindo dados inválidos. | 400 Campos obrigatórios ausentes ou inválidos | API |
+| CT03 | O usuário não poderá se cadastrar com campos obrigatórios ausentes. | 400 Campos obrigatórios ausentes ou inválidos | API |
+| CT04 | O usuário não poderá se cadastrar com nome de usuário já cadastrado. | 409 Nome de usuário já cadastrado | API |
 
 ### US02: Como usuário, quero fazer login.
 
-| ID | Condição | Resultado Esperado | Camada |
-|----|----------|------------------|--------|
-|    | O usuário poderá fazer login com credenciais válidas. | 200 Login bem-sucedido | API |
-|    | O usuário não poderá fazer login com credenciais inválidas. | 401 Usuário ou senha inválidos | API |
-|    | O usuário não poderá fazer login com campos obrigatórios ausentes. | 400 Campos obrigatórios ausentes | API |
+| ID   | Condição | Resultado Esperado | Camada |
+|------|----------|------------------|--------|
+| CT05 | O usuário poderá fazer login com credenciais válidas. | 200 Login bem-sucedido | API |
+| CT06 | O usuário não poderá fazer login com credenciais inválidas. | 401 Usuário ou senha inválidos | API |
+| CT07 | O usuário não poderá fazer login com campos obrigatórios ausentes. | 400 Campos obrigatórios ausentes | API |
 
 ### US03: Como usuário, quero acessar minhas informações.
 
-| ID | Condição | Resultado Esperado | Camada |
-|----|----------|------------------|--------|
-|    | O usuário poderá acessar suas informações com autenticação válida. | 200 Dados do usuário | API |
-|    | O usuário não poderá acessar suas informações sem autenticação válida. | 401 Token não fornecido | API |
-|    | O usuário não poderá acessar suas informações com autenticação inválida. | 403 Token inválido | API |
-|    | O usuário não poderá acessar informações de outro usuário. | 404 Usuário não encontrado | API |
+| ID   | Condição | Resultado Esperado | Camada |
+|------|----------|------------------|--------|
+| CT08 | O usuário poderá acessar suas informações com autenticação válida. | 200 Dados do usuário | API |
+| CT09 | O usuário não poderá acessar suas informações sem autenticação válida. | 401 Token não fornecido | API |
+| CT10 | O usuário não poderá acessar suas informações com autenticação inválida. | 403 Token inválido | API |
+| CT11 | O usuário não poderá acessar informações de outro usuário. | 404 Usuário não encontrado | API |
 
 ### US04: Como usuário, quero adicionar destinos à lista de desejos.
 
-| ID | Condição | Resultado Esperado | Camada |
-|----|----------|------------------|--------|
-|    | O usuário poderá registrar um destino com dados válidos. | 201 Destino criado | API |
-|    | O usuário não poderá registrar um destino com campos obrigatórios ausentes. | 400 Nome ou status ausente ou inválido | API |
-|    | O usuário não poderá registrar um destino com dados inválidos. | 400 Nome ou status ausente ou inválido | API |
-|    | O usuário não poderá registrar um destino sem autenticação válida. | 401 Token não fornecido | API |
-|    | O usuário não poderá registrar um destino com autenticação inválida. | 403 Token inválido | API |
+| ID   | Condição | Resultado Esperado | Camada |
+|------|----------|------------------|--------|
+| CT12 | O usuário poderá registrar um destino com dados válidos. | 201 Destino criado | API |
+| CT13 | O usuário não poderá registrar um destino com campos obrigatórios ausentes. | 400 Nome ou status ausente ou inválido | API |
+| CT14 | O usuário não poderá registrar um destino com dados inválidos. | 400 Nome ou status ausente ou inválido | API |
+| CT15 | O usuário não poderá registrar um destino sem autenticação válida. | 401 Token não fornecido | API |
+| CT16 | O usuário não poderá registrar um destino com autenticação inválida. | 403 Token inválido | API |
 
 ### US05: Como usuário, quero acessar todos os destinos na minha lista.
 
-| ID | Condição | Resultado Esperado | Camada |
-|----|----------|------------------|--------|
-|    | O usuário poderá acessar sua lista de destinos com dados e autenticação válida. | 200 Lista de destinos | API |
-|    | O usuário não poderá acessar sua lista de destinos sem autenticação válida. | 401 Token não fornecido | API |
-|    | O usuário não poderá acessar sua lista de destinos com autenticação inválida. | 403 Token inválido | API |
+| ID   | Condição | Resultado Esperado | Camada |
+|------|----------|------------------|--------|
+| CT17 | O usuário poderá acessar sua lista de destinos com dados e autenticação válida. | 200 Lista de destinos | API |
+| CT18 | O usuário não poderá acessar sua lista de destinos sem autenticação válida. | 401 Token não fornecido | API |
+| CT19 | O usuário não poderá acessar sua lista de destinos com autenticação inválida. | 403 Token inválido | API |
 
 ### US06: Como usuário, quero buscar detalhes de um destino específico na minha lista.
 
-| ID | Condição | Resultado Esperado | Camada |
-|----|----------|------------------|--------|
-|    | O usuário poderá acessar as informações do destino com dados e autenticação válida. | 200 Detalhes do destino | API |
-|    | O usuário não poderá acessar informações de destinos inexistentes. | 404 Destino não encontrado | API |
-|    | O usuário não poderá acessar informações do destino sem autenticação válida. | 401 Token não fornecido | API |
-|    | O usuário não poderá acessar informações do destino com autenticação inválida. | 403 Token inválido | API |
+| ID   | Condição | Resultado Esperado | Camada |
+|------|----------|------------------|--------|
+| CT20 | O usuário poderá acessar as informações do destino com dados e autenticação válida. | 200 Detalhes do destino | API |
+| CT21 | O usuário não poderá acessar informações de destinos inexistentes. | 404 Destino não encontrado | API |
+| CT22 | O usuário não poderá acessar informações do destino sem autenticação válida. | 401 Token não fornecido | API |
+| CT23 | O usuário não poderá acessar informações do destino com autenticação inválida. | 403 Token inválido | API |
 
 ### US07: Como usuário, quero atualizar as informações dos destinos na minha lista.
 
-| ID | Condição | Resultado Esperado | Camada |
-|----|----------|------------------|--------|
-|    | O usuário poderá atualizar as informações do destino com dados e autenticação válida. | 200 Destino atualizado | API |
-|    | O usuário não poderá atualizar as informações do destino com status inválido. | 400 Status inválido | API |
-|    | O usuário não poderá atualizar informações de destino inexistentes. | 404 Destino não encontrado | API |
-|    | O usuário não poderá atualizar informações do destino sem autenticação válida. | 401 Token não fornecido | API |
-|    | O usuário não poderá atualizar informações do destino com autenticação inválida. | 403 Token inválido | API |
+| ID   | Condição | Resultado Esperado | Camada |
+|------|----------|------------------|--------|
+| CT24 | O usuário poderá atualizar as informações do destino com dados e autenticação válida. | 200 Destino atualizado | API |
+| CT25 | O usuário não poderá atualizar as informações do destino com status inválido. | 400 Status inválido | API |
+| CT26 | O usuário não poderá atualizar informações de destino inexistentes. | 404 Destino não encontrado | API |
+| CT27 | O usuário não poderá atualizar informações do destino sem autenticação válida. | 401 Token não fornecido | API |
+| CT28 | O usuário não poderá atualizar informações do destino com autenticação inválida. | 403 Token inválido | API |
 
 ### US08: Como usuário, quero deletar um destino específico da minha lista.
 
-| ID | Condição | Resultado Esperado | Camada |
-|----|----------|------------------|--------|
-|    | O usuário poderá deletar um destino com dados e autenticação válida. | 200 Destino removido com sucesso | API |
-|    | O usuário não poderá deletar um destino inexistente. | 404 Destino não encontrado | API |
-|    | O usuário não poderá deletar um destino sem autenticação válida. | 401 Token não fornecido | API |
-|    | O usuário não poderá deletar um destino com autenticação inválida. | 403 Token inválido | API |
+| ID   | Condição | Resultado Esperado | Camada |
+|------|----------|------------------|--------|
+| CT29 | O usuário poderá deletar um destino com dados e autenticação válida. | 200 Destino removido com sucesso | API |
+| CT30 | O usuário não poderá deletar um destino inexistente. | 404 Destino não encontrado | API |
+| CT31 | O usuário não poderá deletar um destino sem autenticação válida. | 401 Token não fornecido | API |
+| CT32 | O usuário não poderá deletar um destino com autenticação inválida. | 403 Token inválido | API |
 
 ---
 
