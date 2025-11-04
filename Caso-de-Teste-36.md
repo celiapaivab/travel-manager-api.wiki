@@ -1,0 +1,26 @@
+# Caso de Teste 36
+
+## Informações Gerais
+
+- **ID:** 36  
+- **Título:** Atualizar informação de destino inexistente  
+- **Prioridade:** Alta  
+- **Rastreabilidade:** US07  
+- **Endpoint:** `/api/destinations/{id}`  
+
+## Pré-Condições
+
+- O serviço da API deve estar ativo  
+- O usuário `"maria.silva"` deve estar registrado com a senha `"123456"`  
+- O usuário deve estar autenticado e possuir um token válido  
+
+## Passos do Caso de Teste
+
+| Passo | Ação | Resultado Esperado |
+|-------|------|--------------------|
+| 1 | Fazer login com o usuário:<br>username: `"maria.silva"`<br>password: `"123456"` | Token válido é gerado |
+| 2 | Enviar requisição **PUT** para `/api/destinations/{id}` com os dados:<br><pre>{<br>  "name": "rio",<br>  "status": "planning",<br>  "details": "visitar copa",<br>  "date": "2025-12-04"<br>}</pre>utilizando o token válido e fornecendo um **id inexistente** | A API retorna **status 404** com a mensagem **"Destino não encontrado"** |
+
+## Pós-Condições
+
+- Nenhuma alteração é realizada, pois o destino não existe.
