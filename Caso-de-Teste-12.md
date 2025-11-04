@@ -1,0 +1,26 @@
+# Caso de Teste
+
+## Informações Gerais
+
+- **ID:** 12  
+- **Título:** Acessar informações do usuário com autenticação válida  
+- **Prioridade:** Alta  
+- **Rastreabilidade:** US03  
+- **Endpoint:** `/api/users/user`  
+
+## Pré-Condições
+
+- O serviço da API deve estar ativo  
+- O usuário `"maria.silva"` deve estar registrado com a senha `"123456"`  
+- O usuário deve estar autenticado e possuir um token válido  
+
+## Passos do Caso de Teste
+
+| Passo | Ação | Resultado Esperado |
+|-------|------|------------------|
+| 1 | Fazer login com o usuário: <br>username: `"maria.silva"`<br>password: `"123456"` | Token de autenticação é gerado |
+| 2 | Enviar requisição GET para `/api/users/user` utilizando o token | A API retorna status 200 com os dados do usuário |
+
+## Pós-Condições
+
+- O usuário `"maria.silva"` continua autenticado
