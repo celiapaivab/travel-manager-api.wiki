@@ -134,7 +134,7 @@ Garantir que todos os endpoints da API funcionem corretamente, respeitando regra
 
 - **Explore** todos os endpoints de destinos (POST, GET, PUT, DELETE)
 - **Com** heurística de teste do tipo CRUD
-- **Para descobrir** se o funcionamento das operações de criar, ler, atualizar e deletar mantém a integridade dos dados.
+- **Para descobrir** se cada endpoint responde corretamente apenas aos métodos esperados.
 
 **[Missão 6 - Autenticação de endpoints](https://github.com/celiapaivab/travel-manager-api/wiki/Relat%C3%B3rio-de-Sess%C3%A3o-06)**
 
