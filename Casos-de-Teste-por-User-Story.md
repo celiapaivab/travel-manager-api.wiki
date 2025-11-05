@@ -28,7 +28,7 @@
 | 12 | GET /api/users/user | [Acessar informações do usuário com autenticação válida](https://github.com/celiapaivab/travel-manager-api/wiki/Caso-de-Teste-12) |
 | 13 | GET /api/users/user | [Acessar informações do usuário com autenticação ausente](https://github.com/celiapaivab/travel-manager-api/wiki/Caso-de-Teste-13) |
 | 14 | GET /api/users/user | [Acessar informações do usuário com autenticação inválida](https://github.com/celiapaivab/travel-manager-api/wiki/Caso-de-Teste-14) |
-| 15 | GET /api/users/user | [Acessar informações de outro usuário](https://github.com/celiapaivab/travel-manager-api/wiki/Caso-de-Teste-15) |
+| 15 | GET /api/users/user | [Acessar informações de usuário com token expirado](https://github.com/celiapaivab/travel-manager-api/wiki/Caso-de-Teste-15) |
 
 ## US04 - Registro de Destinos
 
