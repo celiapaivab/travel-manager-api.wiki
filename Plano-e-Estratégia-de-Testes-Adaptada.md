@@ -15,15 +15,16 @@ Garantir que todos os endpoints da API funcionem corretamente, respeitando regra
 ## 2. User Stories e Estimativa de Esforço em Testes
 
 | Código | Descrição | Esforço |
-|--------|-----------|---------|
-| US01   | Como usuário, quero me registrar. |  |
-| US02   | Como usuário, quero fazer login. |  |
-| US03   | Como usuário, quero acessar minhas informações. |  |
-| US04   | Como usuário, quero adicionar destinos à lista de desejos. |  |
-| US05   | Como usuário, quero acessar todos os destinos na minha lista. |  |
-| US06   | Como usuário, quero buscar detalhes de um destino específico na minha lista. |  |
-| US07   | Como usuário, quero atualizar as informações dos destinos na minha lista. |  |
-| US08   | Como usuário, quero deletar um destino específico da minha lista. |  |
+|--------|------------|---------|
+| [US01](https://github.com/celiapaivab/travel-manager-api/wiki/Casos-de-Teste-por-User-Story#us01---registro-de-usuário) | Como usuário, quero me registrar. |  |
+| [US02](https://github.com/celiapaivab/travel-manager-api/wiki/Casos-de-Teste-por-User-Story#us02---login-de-usuário) | Como usuário, quero fazer login. |  |
+| [US03](https://github.com/celiapaivab/travel-manager-api/wiki/Casos-de-Teste-por-User-Story#us03---acesso-a-informações-do-usuário) | Como usuário, quero acessar minhas informações. |  |
+| [US04](https://github.com/celiapaivab/travel-manager-api/wiki/Casos-de-Teste-por-User-Story#us04---registro-de-destinos) | Como usuário, quero adicionar destinos à lista de desejos. |  |
+| [US05](https://github.com/celiapaivab/travel-manager-api/wiki/Casos-de-Teste-por-User-Story#us05---listar-destinos-do-usuário) | Como usuário, quero acessar todos os destinos na minha lista. |  |
+| [US06](https://github.com/celiapaivab/travel-manager-api/wiki/Casos-de-Teste-por-User-Story#us06---acessar-destino-específico) | Como usuário, quero buscar detalhes de um destino específico na minha lista. |  |
+| [US07](https://github.com/celiapaivab/travel-manager-api/wiki/Casos-de-Teste-por-User-Story#us07---atualizar-destino) | Como usuário, quero atualizar as informações dos destinos na minha lista. |  |
+| [US08](https://github.com/celiapaivab/travel-manager-api/wiki/Casos-de-Teste-por-User-Story#us08---deletar-destino) | Como usuário, quero deletar um destino específico da minha lista. |  |
+
 
 ---
 
@@ -123,7 +124,7 @@ Garantir que todos os endpoints da API funcionem corretamente, respeitando regra
 - **Com** heurística de teste de Caracteres especiais
 - **Para descobrir** como o sistema lida com usernames e senhas contendo dados inválidos.
 
-**[Missão 4 - Login de usuário não existente](https://github.com/celiapaivab/travel-manager-api/wiki/Relat%C3%B3rio-de-Sess%C3%A3o-04)**]
+**[Missão 4 - Login de usuário não existente](https://github.com/celiapaivab/travel-manager-api/wiki/Relat%C3%B3rio-de-Sess%C3%A3o-04)**
 
 - **Explore** o endpoint de login
 - **Com** heurística de teste de Nome inexistente
