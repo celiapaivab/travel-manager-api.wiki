@@ -19,7 +19,7 @@
 | Passo | Ação | Resultado Esperado |
 |-------|------|------------------|
 | 1 | Obter um token expirado do usuário "maria.silva" | Token expirado disponível |
-| 2 | Enviar requisição GET para /api/users/user utilizando o token expirado | A API retorna status 404 com a mensagem "Usuário não encontrado" |
+| 2 | Enviar requisição GET para /api/users/user utilizando o token expirado | A API retorna status 403 com a mensagem "Token inválido" |
 
 ## Pós-Condições
 
