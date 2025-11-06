@@ -13,3 +13,5 @@ Bem-vindo à documentação do **Travel Manager API**. Aqui você encontrará os
 - [Casos de Teste por User Story](https://github.com/celiapaivab/travel-manager-api/wiki/Casos-de-Teste-por-User-Story)  
   Lista completa dos casos de teste organizados por User Story, com links diretos para cada caso.
 
+- [Missões de Teste Exploratório](https://github.com/celiapaivab/travel-manager-api/wiki/Miss%C3%B5es-de-Teste-Explorat%C3%B3rio)  
+  Índice das missões de teste exploratório, com links diretos para cada sessão detalhada.
