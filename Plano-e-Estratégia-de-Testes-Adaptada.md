@@ -124,31 +124,37 @@ Garantir que todos os endpoints da API funcionem corretamente, respeitando regra
 - **Com** heurística de teste de Caracteres especiais
 - **Para descobrir** como o sistema lida com usernames e senhas contendo dados inválidos.
 
-**[Missão 4 - Login de usuário não existente](https://github.com/celiapaivab/travel-manager-api/wiki/Relat%C3%B3rio-de-Sess%C3%A3o-04)**
+**[Missão 4 - Registro de usuário com números](https://github.com/celiapaivab/travel-manager-api/wiki/Relat%C3%B3rio-de-Sess%C3%A3o-04)**
+
+- **Explore** o endpoint de login  
+- **Com** heurística de teste de Entrada Numérica
+- **Para descobrir** como o sistema lida com usernames e senhas contendo apenas números
+
+**[Missão 5 - Login de usuário não existente](https://github.com/celiapaivab/travel-manager-api/wiki/Relat%C3%B3rio-de-Sess%C3%A3o-05)**
 
 - **Explore** o endpoint de login
 - **Com** heurística de teste de Nome inexistente
 - **Para descobrir** como o sistema responde ao tentar logar com um usuário que não existe.
 
-**[Missão 5 - Funcionamento CRUD de destinos](https://github.com/celiapaivab/travel-manager-api/wiki/Relat%C3%B3rio-de-Sess%C3%A3o-05)**
+**[Missão 6 - Funcionamento CRUD de destinos](https://github.com/celiapaivab/travel-manager-api/wiki/Relat%C3%B3rio-de-Sess%C3%A3o-06)**
 
 - **Explore** todos os endpoints de destinos (POST, GET, PUT, DELETE)
 - **Com** heurística de teste do tipo CRUD
 - **Para descobrir** se cada endpoint responde corretamente apenas aos métodos esperados.
 
-**[Missão 6 - Autenticação de endpoints](https://github.com/celiapaivab/travel-manager-api/wiki/Relat%C3%B3rio-de-Sess%C3%A3o-06)**
+**[Missão 7 - Autenticação de endpoints](https://github.com/celiapaivab/travel-manager-api/wiki/Relat%C3%B3rio-de-Sess%C3%A3o-07)**
 
 - **Explore** todos os endpoints protegidos com autenticação
 - **Com** heurística de teste do tipo abordagem contrária
 - **Para descobrir** se o sistema impede acesso sem token válido, com token inválido ou com token de outro usuário.
 
-**[Missão 7 - Criação de destino com status inválido](https://github.com/celiapaivab/travel-manager-api/wiki/Relat%C3%B3rio-de-Sess%C3%A3o-07)**
+**[Missão 8 - Criação de destino com status inválido](https://github.com/celiapaivab/travel-manager-api/wiki/Relat%C3%B3rio-de-Sess%C3%A3o-08)**
 
 - **Explore** o endpoint de registro de destino
 - **Com** heurística de teste do tipo abordagem contrária
 - **Para descobrir** como o sistema reage quando um destino é criado com status inválido.
 
-**[Missão 8 - Edição de destino com informações inválidas](https://github.com/celiapaivab/travel-manager-api/wiki/Relat%C3%B3rio-de-Sess%C3%A3o-08)**
+**[Missão 9 - Edição de destino com informações inválidas](https://github.com/celiapaivab/travel-manager-api/wiki/Relat%C3%B3rio-de-Sess%C3%A3o-09)**
 
 - **Explore** o endpoint de registro de destino
 - **Com** heurística de teste do tipo abordagem contrária
