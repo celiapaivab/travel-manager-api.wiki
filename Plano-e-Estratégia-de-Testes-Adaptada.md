@@ -154,11 +154,11 @@ Garantir que todos os endpoints da API funcionem corretamente, respeitando regra
 - **Com** heurística de teste do tipo abordagem contrária
 - **Para descobrir** como o sistema reage quando um destino é criado com status inválido.
 
-**[Missão 9 - Edição de destino com informações inválidas](https://github.com/celiapaivab/travel-manager-api/wiki/Relat%C3%B3rio-de-Sess%C3%A3o-09)**
+**[Missão 9 - Edição de destino com com status inválido](https://github.com/celiapaivab/travel-manager-api/wiki/Relat%C3%B3rio-de-Sess%C3%A3o-09)**
 
 - **Explore** o endpoint de registro de destino
 - **Com** heurística de teste do tipo abordagem contrária
-- **Para descobrir** como o sistema reage ao tentar atualizar um destino com dados incorretos.
+- **Para descobrir** como o sistema reage ao tentar atualizar um destino com status inválido.
 
 ---
 
