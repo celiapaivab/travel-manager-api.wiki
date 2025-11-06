@@ -1,7 +1,7 @@
-# Missão 8 - Edição de destino com informações inválidas
+# Missão 9 - Edição de destino com informações inválidas
 
-**Data e Hora do Início:** <preencher>  
-**Nome do Testador:** <preencher>  
+**Data e Hora do Início:** 06/11/25 - 14:37 
+**Nome do Testador:** Celia Bruno
 **Módulo:** Registro de Usuário
 
 ## Test Charter
