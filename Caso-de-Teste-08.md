@@ -16,7 +16,7 @@
 
 | Passo | Ação | Resultado Esperado |
 |-------|------|------------------|
-| 1 | Enviar requisição POST para `/api/users/login` com os dados: <br>username: `123456`<br>password: `"123456"` | A API retorna status 401 com a mensagem "Usuário ou senha inválidos" |
+| 1 | Enviar requisição POST para `/api/users/login` com os dados: <br>username: `"invalid_name"`<br>password: `"123456"` | A API retorna status 401 com a mensagem "Usuário ou senha inválidos" |
 
 ## Pós-Condições
 
