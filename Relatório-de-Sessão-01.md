@@ -13,7 +13,7 @@
 10 minutos
 
 ## Notas*
-- (I) String com 256 caracteres: "LoremipsumdolorsitametconsecteturadipiscingelitSeddoeiusmodtemporincididuntutlaboreetdoloremagnaaliquaUtenimadminimveniamquisnostrudexercitationullamcolaborisnisiutaliquipexeacommodoconsequatDuisauteiruredolorinreprehenderitinvoluptate"
+- (I) String com 256 caracteres: `LoremipsumdolorsitametconsecteturadipiscingelitSeddoeiusmodtemporincididuntutlaboreetdoloremagnaaliquaUtenimadminimveniamquisnostrudexercitationullamcolaborisnisiutaliquipexeacommodoconsequatDuisauteiruredolorinreprehenderitinvoluptate`
 - (R) O sistema pode não validar o tamanho acima do máximo permitido para campos de entrada (username e password)
 
 ## Defeitos
