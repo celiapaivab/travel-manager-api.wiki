@@ -160,9 +160,9 @@ Garantir que todos os endpoints da API funcionem corretamente, respeitando regra
 
 | Tipo | Teste | Resultado Esperado |
 |------|-------|------------------|
-| Performance | | |
-| Performance | | |
-| Performance | | |
+| Performance | Smoke Test | Endpoint respondendo em até 3s no percentil 90, 5s máximo, sem falhas acima de 1%.|
+
+> Observação: Os mesmos testes de performance foram aplicados a todos os endpoints da API, utilizando os mesmos stages e thresholds, garantindo consistência na avaliação do desempenho do sistema.
 
 ---
 
