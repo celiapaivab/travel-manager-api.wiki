@@ -5,7 +5,7 @@
 * **Módulo:** Registro de Destino
 
 ## Test Charter
-  - **Explore** o endpoint de registro de destino  
+  - **Explore** o endpoint de edição de destino  
   - **Com** heurística de teste do tipo abordagem contrária  
   - **Para descobrir** como o sistema reage ao tentar atualizar um destino com status inválido.
 
