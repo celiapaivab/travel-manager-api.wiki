@@ -1,7 +1,7 @@
-# Missão 7 - Criação de destino com status inválido
+# Missão 8 - Criação de destino com status inválido
 
-**Data e Hora do Início:** <preencher>  
-**Nome do Testador:** <preencher>  
+**Data e Hora do Início:** 06/11/25 - 14:37 
+**Nome do Testador:** Celia Bruno
 **Módulo:** Registro de Usuário
 
 ## Test Charter
