@@ -160,6 +160,12 @@ Garantir que todos os endpoints da API funcionem corretamente, respeitando regra
 - **Com** heurística de teste do tipo abordagem contrária
 - **Para descobrir** como o sistema reage ao tentar atualizar um destino com status inválido.
 
+**[Missão 10 - Edição de destinos com campos ausentes](https://github.com/celiapaivab/travel-manager-api/wiki/Relat%C3%B3rio-de-Sess%C3%A3o-10)**
+
+- **Explore** o endpoint de edição de destino  
+- **Com** heurística de teste do tipo abordagem contrária  
+- **Para descobrir** como o sistema reage ao tentar atualizar um destino com campos da requisição ausentes.
+
 ---
 
 ## 5. Testes Não-Funcionais
