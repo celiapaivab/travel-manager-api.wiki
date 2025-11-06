@@ -1,7 +1,7 @@
-# Missão 4 - Login de usuário não existente
+# Missão 5 - Login de usuário não existente
 
-**Data e Hora do Início:** <preencher>  
-**Nome do Testador:** <preencher>  
+**Data e Hora do Início:** 06/11/25 - 14:37 
+**Nome do Testador:** Celia Bruno
 **Módulo:** Registro de Usuário
 
 ## Test Charter
