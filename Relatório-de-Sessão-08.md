@@ -13,12 +13,12 @@
 15 minutos
 
 ## Notas*
-- (I) Testes realizados com status: `"done"`, `"planned"`, `"1234"`, `1234`, `False`, `[]`, `{}` → todas retornaram 403 - "message": "Status inválido"
+- (I) Testes realizados com status: `"done"`, `"planned"`, `"1234"`, `1234`, `False`, `[]`, `{}` → todas retornaram 400 - "message": "Status inválido"
 - (I) Teste com status vazio `""` → retornou 400 - "message": "Nome e status são obrigatórios".
 - (R) Se regras de status não forem implementadas corretamente, pode permitir criação de destinos com status incorreto.
 
 ## Defeitos
-- Nenhum efeito encontrado
+- Nenhum defeito encontrado.
 
 ## Perguntas
 - Mensagem "Status inválido" é suficiente para todas as entradas inválidas ou deveria detalhar o valor rejeitado?
