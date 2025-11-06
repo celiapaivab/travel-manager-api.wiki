@@ -1,8 +1,8 @@
 # Missão 2 - Registro de usuário com caracteres asiáticos
 
-**Data e Hora do Início:** 06/11/25 - 14:48 
-**Nome do Testador:** Celia Bruno 
-**Módulo:** Registro de Usuário
+* **Data e Hora do Início:** 06/11/25 - 14:48 
+* **Nome do Testador:** Celia Bruno 
+* **Módulo:** Registro de Usuário
 
 ## Test Charter
   - **Explore** o endpoint de registro  
