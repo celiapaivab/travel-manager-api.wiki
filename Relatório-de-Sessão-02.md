@@ -1,7 +1,7 @@
 # Missão 2 - Registro de usuário com caracteres asiáticos
 
-**Data e Hora do Início:** <preencher>  
-**Nome do Testador:** <preencher>  
+**Data e Hora do Início:** 06/11/25 - 14:48 
+**Nome do Testador:** Celia Bruno 
 **Módulo:** Registro de Usuário
 
 ## Test Charter
@@ -10,19 +10,16 @@
   - **Para descobrir** como o sistema lida com usernames e senhas contendo dados inválidos.
 
 ## Tamanho da Sessão
-30 minutos
+10 minutos
 
 ## Notas*
-- (I) ...
-- (I) ...
-- (R) ...
+- (I) Caracteres asiáticos - 漢字語日韓文
+- (R) O sistema deve tratar corretamente caracteres fora do padrão ASCII.
 
 ## Defeitos
-- ...
-- ...
-- ...
+- É possível registrar username com caracteres asiáticos.
+- É possível registrar senha com caracteres asiáticos.
+- É possível registrar username e senha com caracteres asiáticos.
 
 ## Perguntas
-- ...
-- ...
-- ...
+- O sistema possui restrições explícitas quanto a caracteres especiais aceitos em username e senha?
