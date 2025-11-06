@@ -13,7 +13,7 @@
 10 minutos
 
 ## Notas*
-- (I) Caracteres asiáticos - 漢字語日韓文
+- (I) String com caracteres asiáticos: `漢字語日韓文`
 - (R) O sistema deve tratar corretamente caracteres fora do padrão ASCII.
 
 ## Defeitos
