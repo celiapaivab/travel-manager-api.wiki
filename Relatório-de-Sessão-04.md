@@ -10,7 +10,7 @@
   - **Para descobrir** como o sistema lida com usernames e senhas contendo apenas números
 
 ## Tamanho da Sessão
-10 minutos
+20 minutos
 
 ## Notas*
 - (I) Entrada numérica: `123456`
