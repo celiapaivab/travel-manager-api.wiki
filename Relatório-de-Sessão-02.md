@@ -7,7 +7,7 @@
 ## Test Charter
   - **Explore** o endpoint de registro  
   - **Com** heurística de teste de Caracteres asiáticos  
-  - **Para descobrir** como o sistema lida com usernames e senhas contendo dados inválidos.
+  - **Para descobrir** como o sistema lida com usernames e senhas contendo dados como caracteres asiáticos.
 
 ## Tamanho da Sessão
 10 minutos
