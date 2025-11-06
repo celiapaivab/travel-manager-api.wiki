@@ -1,8 +1,8 @@
 # Missão 1 - Registro de usuário com strings longas
 
-**Data e Hora do Início:** 06/11/25 - 14:37 
-**Nome do Testador:** Celia Bruno
-**Módulo:** Registro de Usuário
+* **Data e Hora do Início:** 06/11/25 - 14:37 
+* **Nome do Testador:** Celia Bruno
+* **Módulo:** Registro de Usuário
 
 ## Test Charter
   - **Explore** o endpoint de registro  
