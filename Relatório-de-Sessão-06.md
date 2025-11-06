@@ -2,7 +2,7 @@
 
 * **Data e Hora do Início:** 06/11/25 - 16:48
 * **Nome do Testador:** Celia Bruno 
-* **Módulo:** Registro de Usuário
+* **Módulo:** Registro de Destino
 
 ## Test Charter
   - **Explore** todos os endpoints de destinos (POST, GET, PUT, DELETE)  
