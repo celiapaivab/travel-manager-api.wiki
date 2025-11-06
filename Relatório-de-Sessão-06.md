@@ -1,7 +1,7 @@
-# Missão 5 - Funcionamento CRUD de destinos
+# Missão 6 - Funcionamento CRUD de destinos
 
-**Data e Hora do Início:** <preencher>  
-**Nome do Testador:** <preencher>  
+**Data e Hora do Início:** 06/11/25 - 14:37 
+**Nome do Testador:** Celia Bruno 
 **Módulo:** Registro de Usuário
 
 ## Test Charter
