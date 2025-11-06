@@ -146,7 +146,7 @@ Garantir que todos os endpoints da API funcionem corretamente, respeitando regra
 
 - **Explore** todos os endpoints protegidos com autenticação
 - **Com** heurística de teste do tipo abordagem contrária
-- **Para descobrir** se o sistema impede acesso sem token válido, com token inválido ou com token de outro usuário.
+- **Para descobrir** se o sistema impede acesso sem token válido, com token inválido ou com token expirado.
 
 **[Missão 8 - Criação de destino com status inválido](https://github.com/celiapaivab/travel-manager-api/wiki/Relat%C3%B3rio-de-Sess%C3%A3o-08)**
 
