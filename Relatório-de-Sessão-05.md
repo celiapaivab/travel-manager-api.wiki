@@ -6,7 +6,7 @@
 
 ## Test Charter
   - **Explore** o endpoint de login  
-  - **Com** heurística de teste de Nome inexistente  
+  - **Com** heurística de VADER - Data  
   - **Para descobrir** como o sistema responde ao tentar logar com um usuário que não existe.
 
 ## Tamanho da Sessão
