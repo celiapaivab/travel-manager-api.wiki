@@ -8,22 +8,23 @@ Saiba mais em [www.juliodelima.com.br](https://www.juliodelima.com.br).
 
 **Gerenciar destinos de viagem**  
 Garantir que todos os endpoints da API funcionem corretamente, respeitando regras de negócio, status codes e estrutura de resposta.  
-**Esforço estimado:** XX horas (incluindo automação e revisão de relatórios)
+**Esforço estimado:** 30 horas (incluindo automação e revisão de relatórios)
 
 ---
 
 ## 2. User Stories e Estimativa de Esforço em Testes
 
-| Código | Descrição | Esforço |
-|--------|------------|---------|
-| [US01](https://github.com/celiapaivab/travel-manager-api/wiki/Casos-de-Teste-por-User-Story#us01---registro-de-usuário) | Como usuário, quero me registrar. |  |
-| [US02](https://github.com/celiapaivab/travel-manager-api/wiki/Casos-de-Teste-por-User-Story#us02---login-de-usuário) | Como usuário, quero fazer login. |  |
-| [US03](https://github.com/celiapaivab/travel-manager-api/wiki/Casos-de-Teste-por-User-Story#us03---acesso-a-informações-do-usuário) | Como usuário, quero acessar minhas informações. |  |
-| [US04](https://github.com/celiapaivab/travel-manager-api/wiki/Casos-de-Teste-por-User-Story#us04---registro-de-destinos) | Como usuário, quero adicionar destinos à lista de desejos. |  |
-| [US05](https://github.com/celiapaivab/travel-manager-api/wiki/Casos-de-Teste-por-User-Story#us05---listar-destinos-do-usuário) | Como usuário, quero acessar todos os destinos na minha lista. |  |
-| [US06](https://github.com/celiapaivab/travel-manager-api/wiki/Casos-de-Teste-por-User-Story#us06---acessar-destino-específico) | Como usuário, quero buscar detalhes de um destino específico na minha lista. |  |
-| [US07](https://github.com/celiapaivab/travel-manager-api/wiki/Casos-de-Teste-por-User-Story#us07---atualizar-destino) | Como usuário, quero atualizar as informações dos destinos na minha lista. |  |
-| [US08](https://github.com/celiapaivab/travel-manager-api/wiki/Casos-de-Teste-por-User-Story#us08---deletar-destino) | Como usuário, quero deletar um destino específico da minha lista. |  |
+| Código | Descrição | Esforço Estimado |
+|--------|------------|-----------------|
+| [US01](https://github.com/celiapaivab/travel-manager-api/wiki/Casos-de-Teste-por-User-Story#us01---registro-de-usuário) | Como usuário, quero me registrar. | 4h |
+| [US02](https://github.com/celiapaivab/travel-manager-api/wiki/Casos-de-Teste-por-User-Story#us02---login-de-usuário) | Como usuário, quero fazer login. | 4h |
+| [US03](https://github.com/celiapaivab/travel-manager-api/wiki/Casos-de-Teste-por-User-Story#us03---acesso-a-informações-do-usuário) | Como usuário, quero acessar minhas informações. | 3h |
+| [US04](https://github.com/celiapaivab/travel-manager-api/wiki/Casos-de-Teste-por-User-Story#us04---registro-de-destinos) | Como usuário, quero adicionar destinos à lista de desejos. | 5h |
+| [US05](https://github.com/celiapaivab/travel-manager-api/wiki/Casos-de-Teste-por-User-Story#us05---listar-destinos-do-usuário) | Como usuário, quero acessar todos os destinos na minha lista. | 3h |
+| [US06](https://github.com/celiapaivab/travel-manager-api/wiki/Casos-de-Teste-por-User-Story#us06---acessar-destino-específico) | Como usuário, quero buscar detalhes de um destino específico na minha lista. | 5h |
+| [US07](https://github.com/celiapaivab/travel-manager-api/wiki/Casos-de-Teste-por-User-Story#us07---atualizar-destino) | Como usuário, quero atualizar as informações dos destinos na minha lista. | 3h |
+| [US08](https://github.com/celiapaivab/travel-manager-api/wiki/Casos-de-Teste-por-User-Story#us08---deletar-destino) | Como usuário, quero deletar um destino específico da minha lista. | 3h |
+
 
 
 ---
@@ -180,22 +181,85 @@ Garantir que todos os endpoints da API funcionem corretamente, respeitando regra
 
 ## 6. Automação de Testes
 
-| ID | Condição | Resultado Esperado | Camada |
-|----|----------|------------------|--------|
-|    |          |                  |        |
+Todos os casos de teste foram automatizados.  
+
+| ID  | Condição | Resultado Esperado | Camada |
+|-----|----------|------------------|--------|
+| 01 | [Registrar novo usuário com dados válidos](https://github.com/celiapaivab/travel-manager-api/wiki/Caso-de-Teste-01) | 201 Usuário registrado | API |
+| 02 | [Registrar novo usuário com username inválido](https://github.com/celiapaivab/travel-manager-api/wiki/Caso-de-Teste-02) | 400 Username inválido | API |
+| 03 | [Registrar novo usuário com senha inválida](https://github.com/celiapaivab/travel-manager-api/wiki/Caso-de-Teste-03) | 400 Senha inválida | API |
+| 04 | [Registrar novo usuário com username ausente](https://github.com/celiapaivab/travel-manager-api/wiki/Caso-de-Teste-04) | 400 Campos obrigatórios ausentes | API |
+| 05 | [Registrar novo usuário com senha ausente](https://github.com/celiapaivab/travel-manager-api/wiki/Caso-de-Teste-05) | 400 Campos obrigatórios ausentes | API |
+| 06 | [Registrar novo usuário já existente](https://github.com/celiapaivab/travel-manager-api/wiki/Caso-de-Teste-06) | 409 Nome de usuário já cadastrado | API |
+| 07 | [Fazer login de usuário com credenciais válidas](https://github.com/celiapaivab/travel-manager-api/wiki/Caso-de-Teste-07) | 200 Login bem-sucedido | API |
+| 08 | [Fazer login de usuário com nome inválido](https://github.com/celiapaivab/travel-manager-api/wiki/Caso-de-Teste-08) | 401 Usuário ou senha inválidos | API |
+| 09 | [Fazer login de usuário com senha inválida](https://github.com/celiapaivab/travel-manager-api/wiki/Caso-de-Teste-09) | 401 Usuário ou senha inválidos | API |
+| 10 | [Fazer login de usuário com nome ausente](https://github.com/celiapaivab/travel-manager-api/wiki/Caso-de-Teste-10) | 400 Campos obrigatórios ausentes | API |
+| 11 | [Fazer login de usuário com senha ausente](https://github.com/celiapaivab/travel-manager-api/wiki/Caso-de-Teste-11) | 400 Campos obrigatórios ausentes | API |
+| 12 | [Acessar informações do usuário com autenticação válida](https://github.com/celiapaivab/travel-manager-api/wiki/Caso-de-Teste-12) | 200 Dados do usuário | API |
+| 13 | [Acessar informações do usuário com autenticação ausente](https://github.com/celiapaivab/travel-manager-api/wiki/Caso-de-Teste-13) | 401 Token não fornecido | API |
+| 14 | [Acessar informações do usuário com autenticação inválida](https://github.com/celiapaivab/travel-manager-api/wiki/Caso-de-Teste-14) | 403 Token inválido | API |
+| 15 | [Acessar informações de usuário com token expirado](https://github.com/celiapaivab/travel-manager-api/wiki/Caso-de-Teste-15) | 403 Token inválido | API |
+| 16 | [Registrar informações de um novo destino com dados válidos](https://github.com/celiapaivab/travel-manager-api/wiki/Caso-de-Teste-16) | 201 Destino criado | API |
+| 17 | [Registrar informações de um novo destino apenas com dados obrigatórios](https://github.com/celiapaivab/travel-manager-api/wiki/Caso-de-Teste-17) | 201 Destino criado | API |
+| 18 | [Registrar informações sem o dado obrigatório nome](https://github.com/celiapaivab/travel-manager-api/wiki/Caso-de-Teste-18) | 400 Nome ausente | API |
+| 19 | [Registrar informações sem o dado obrigatório status](https://github.com/celiapaivab/travel-manager-api/wiki/Caso-de-Teste-19) | 400 Status ausente | API |
+| 20 | [Registrar informações com dado obrigatório nome inválido](https://github.com/celiapaivab/travel-manager-api/wiki/Caso-de-Teste-20) | 400 Nome inválido | API |
+| 21 | [Registrar informações com dado obrigatório status inválido](https://github.com/celiapaivab/travel-manager-api/wiki/Caso-de-Teste-21) | 400 Status inválido | API |
+| 22 | [Registrar informações de um novo destino sem autenticação válida](https://github.com/celiapaivab/travel-manager-api/wiki/Caso-de-Teste-22) | 401 Token não fornecido | API |
+| 23 | [Registrar informações de um novo destino com autenticação inválida](https://github.com/celiapaivab/travel-manager-api/wiki/Caso-de-Teste-23) | 403 Token inválido | API |
+| 24 | [Acessar lista de destinos do usuário com autenticação válida](https://github.com/celiapaivab/travel-manager-api/wiki/Caso-de-Teste-24) | 200 Lista de destinos | API |
+| 25 | [Acessar lista de destinos do usuário sem autenticação válida](https://github.com/celiapaivab/travel-manager-api/wiki/Caso-de-Teste-25) | 401 Token não fornecido | API |
+| 26 | [Acessar lista de destinos do usuário com autenticação inválida](https://github.com/celiapaivab/travel-manager-api/wiki/Caso-de-Teste-26) | 403 Token inválido | API |
+| 27 | [Acessar informação de destino específico com autenticação válida](https://github.com/celiapaivab/travel-manager-api/wiki/Caso-de-Teste-27) | 200 Detalhes do destino | API |
+| 28 | [Acessar destino inexistente com autenticação válida](https://github.com/celiapaivab/travel-manager-api/wiki/Caso-de-Teste-28) | 404 Destino não encontrado | API |
+| 29 | [Acessar destino com autenticação ausente](https://github.com/celiapaivab/travel-manager-api/wiki/Caso-de-Teste-29) | 401 Token não fornecido | API |
+| 30 | [Acessar destino com autenticação inválida](https://github.com/celiapaivab/travel-manager-api/wiki/Caso-de-Teste-30) | 403 Token inválido | API |
+| 31 | [Atualizar nome do destino com autenticação válida](https://github.com/celiapaivab/travel-manager-api/wiki/Caso-de-Teste-31) | 200 Destino atualizado | API |
+| 32 | [Atualizar status do destino com autenticação válida](https://github.com/celiapaivab/travel-manager-api/wiki/Caso-de-Teste-32) | 200 Destino atualizado | API |
+| 33 | [Atualizar detalhes do destino com autenticação válida](https://github.com/celiapaivab/travel-manager-api/wiki/Caso-de-Teste-33) | 200 Destino atualizado | API |
+| 34 | [Atualizar data do destino com autenticação válida](https://github.com/celiapaivab/travel-manager-api/wiki/Caso-de-Teste-34) | 200 Destino atualizado | API |
+| 35 | [Atualizar status com dado inválido](https://github.com/celiapaivab/travel-manager-api/wiki/Caso-de-Teste-35) | 400 Status inválido | API |
+| 36 | [Atualizar destino inexistente](https://github.com/celiapaivab/travel-manager-api/wiki/Caso-de-Teste-36) | 404 Destino não encontrado | API |
+| 37 | [Atualizar destino sem autenticação válida](https://github.com/celiapaivab/travel-manager-api/wiki/Caso-de-Teste-37) | 401 Token não fornecido | API |
+| 38 | [Atualizar destino com autenticação inválida](https://github.com/celiapaivab/travel-manager-api/wiki/Caso-de-Teste-38) | 403 Token inválido | API |
+| 39 | [Deletar destino com autenticação válida](https://github.com/celiapaivab/travel-manager-api/wiki/Caso-de-Teste-39) | 200 Destino removido com sucesso | API |
+| 40 | [Deletar destino inexistente com autenticação válida](https://github.com/celiapaivab/travel-manager-api/wiki/Caso-de-Teste-40) | 404 Destino não encontrado | API |
+| 41 | [Deletar destino sem autenticação válida](https://github.com/celiapaivab/travel-manager-api/wiki/Caso-de-Teste-41) | 401 Token não fornecido | API |
+| 42 | [Deletar destino com autenticação inválida](https://github.com/celiapaivab/travel-manager-api/wiki/Caso-de-Teste-42) | 403 Token inválido | API |
 
 ---
 
 ## 7. Mapeamento dos Dados de Teste
 
 | Dado | Tipo | Responsável | Status |
-|------|------|------------|--------|
-|      |      |            |        |
+-- | -- | -- | --
+Usuário válido ("username": "maria.silva", "password": "123456") | Entrada | QA | Criado
+Token válido (usuário autenticado) | Configuração | QA | Disponível
+Destino válido (name: "Rio de Janeiro", status: "wishlist",""details": "Visitar praia", "date": "2025-12-04") | Entrada | QA | Criado
+Ambiente de testes (http://localhost:3000) | Configuração | QA | Ativo
 
 ---
 
 ## 8. Defeitos Conhecidos
 
-| ID | Defeito | Camada |
-|----|---------|--------|
-|    |         |        |
+| ID     | Defeito | Camada |
+|--------|---------|--------|
+| BUG-01 | [API permite registro de usuário com nome acima do limite esperado](https://github.com/celiapaivab/travel-manager-api/issues/4) | API |
+| BUG-02 | [API permite registro de usuário com senha acima do limite esperado](https://github.com/celiapaivab/travel-manager-api/issues/5) | API |
+| BUG-03 | [API permite registro de usuário com username e senha acima do limite esperado](https://github.com/celiapaivab/travel-manager-api/issues/6) | API |
+| BUG-04 | [API permite registro de username com caracteres asiáticos](https://github.com/celiapaivab/travel-manager-api/issues/7) | API |
+| BUG-05 | [API permite registro de senha com caracteres asiáticos](https://github.com/celiapaivab/travel-manager-api/issues/8) | API |
+| BUG-06 | [API permite registro de username e senha com caracteres asiáticos](https://github.com/celiapaivab/travel-manager-api/issues/9) | API |
+| BUG-07 | [API permite registro de username com caracteres especiais](https://github.com/celiapaivab/travel-manager-api/issues/10) | API |
+| BUG-08 | [API permite registro de senha com caracteres especiais inválidos](https://github.com/celiapaivab/travel-manager-api/issues/11) | API |
+| BUG-09 | [API permite registro de username e senha com caracteres especiais inválidos](https://github.com/celiapaivab/travel-manager-api/issues/12) | API |
+| BUG-10 | [API não valida tipo de dado para username numérico](https://github.com/celiapaivab/travel-manager-api/issues/13) | API |
+| BUG-11 | [API não valida tipo de dado para password numérico](https://github.com/celiapaivab/travel-manager-api/issues/14) | API |
+| BUG-12 | [API não valida tipo de dado para username e password](https://github.com/celiapaivab/travel-manager-api/issues/15) | API |
+| BUG-13 | [O servidor retorna 404 em vez de 405 ao trocar o método HTTP](https://github.com/celiapaivab/travel-manager-api/issues/16) | API |
+| BUG-14 | [Atualização de destino aceita status vazio](https://github.com/celiapaivab/travel-manager-api/issues/17) | API |
+| BUG-15 | [Atualização de destino sem campo "name"](https://github.com/celiapaivab/travel-manager-api/issues/18) | API |
+| BUG-16 | [Atualização de destino sem campo "status"](https://github.com/celiapaivab/travel-manager-api/issues/19) | API |
+| BUG-17 | [Atualização de destino sem campo "details"](https://github.com/celiapaivab/travel-manager-api/issues/20) | API |
+| BUG-18 | [Atualização de destino sem campo "date"](https://github.com/celiapaivab/travel-manager-api/issues/21) | API |
