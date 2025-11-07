@@ -6,7 +6,7 @@
 
 ## Test Charter
   - **Explore** o endpoint de login  
-  - **Com** heurística de teste de Entrada Numérica
+  - **Com** heurística de VADER - Data 
   - **Para descobrir** como o sistema lida com usernames e senhas contendo apenas números
 
 ## Tamanho da Sessão
