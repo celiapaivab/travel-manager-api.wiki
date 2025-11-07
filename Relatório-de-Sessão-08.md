@@ -6,7 +6,7 @@
 
 ## Test Charter
   - **Explore** o endpoint de registro de destino  
-  - **Com** heurística de teste do tipo abordagem contrária  
+  - **Com** heurística de VADER - Data 
   - **Para descobrir** como o sistema reage quando um destino é criado com status inválido.
 
 ## Tamanho da Sessão
