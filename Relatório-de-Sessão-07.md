@@ -6,7 +6,7 @@
 
 ## Test Charter
   - **Explore** todos os endpoints protegidos com autenticação  
-  - **Com** heurística de teste do tipo abordagem contrária  
+  - **Com** heurística de VADER - Authorization
   - **Para descobrir** se o sistema impede acesso sem token válido, com token inválido ou com token expirado.
 
 ## Tamanho da Sessão
