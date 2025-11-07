@@ -6,7 +6,7 @@
 
 ## Test Charter
   - **Explore** todos os endpoints de destinos (POST, GET, PUT, DELETE)  
-  - **Com** heurística de teste do tipo CRUD  
+  - **Com** heurística de VADER - Verb 
   - **Para descobrir** se o funcionamento das operações de criar, ler, atualizar e deletar mantém a integridade dos dados.
 
 ## Tamanho da Sessão
